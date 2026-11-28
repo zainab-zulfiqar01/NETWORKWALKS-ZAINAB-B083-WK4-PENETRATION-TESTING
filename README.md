@@ -100,14 +100,6 @@ The scan reported several alerts related to application security, configuration,
 
 [ZAP Scan Results](Screenshots/E-08-zap-alerts.png)
 
-### Step 2 – SQL Injection – Time-Based Alert
-
-OWASP ZAP identified a potential time-based SQL Injection issue in the `username` parameter of the staff login endpoint. The alert was classified as High Risk with Medium Confidence and required manual verification.
-
-**Screenshot 9: Time-Based SQL Injection Alert**
-
-[SQL Injection Alert](Screenshots/E-09-time-based-sqli.png)
-
 ---
 
 ## 4. Manual Content Discovery

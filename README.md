@@ -30,7 +30,7 @@ The scan identified 11 open TCP ports, while most services returned tcpwrapped r
 
 **Screenshot 1: Nmap Port Scan Results**
 
-[Nmap Scan](Screenshots/E-01-nmap-scan.png)
+[Nmap Scan](E-01-nmap-scan.png)
 
 ### Step 2 – Subdomain Enumeration
 
@@ -38,7 +38,7 @@ I performed subdomain enumeration to identify publicly exposed subdomains associ
 
 **Screenshot 2: Subdomain Enumeration Results**
 
-[Subdomain Enumeration](Screenshots/E-02-subdomain-enumeration.png)
+[Subdomain Enumeration](E-02-subdomain-enumeration.png)
 
 ### Step 3 – HTTP Header Analysis
 
@@ -48,7 +48,7 @@ The response disclosed LiteSpeed server information.
 
 **Screenshot 3: HTTP Header Analysis**
 
-[HTTP Headers](Screenshots/E-03-http-headers.png)
+[HTTP Headers](E-03-http-headers.png)
 
 ### Step 4 – Web Technology Identification
 
@@ -56,7 +56,7 @@ I used WhatWeb to identify the technologies used by the target website.
 
 **Screenshot 4: WhatWeb Results**
 
-[WhatWeb Scan](Screenshots/E-04-whatweb.png)
+[WhatWeb Scan](E-04-whatweb.png)
 
 ---
 
@@ -68,7 +68,7 @@ I tested the patient login functionality and observed a database error after sub
 
 **Screenshot 5: SQL Injection Testing**
 
-[SQL Injection Evidence](Screenshots/E-05-sql-injection.png)
+[SQL Injection Evidence](E-05-sql-injection.png)
 
 ### Step 2 – Directory Browsing
 
@@ -76,7 +76,7 @@ During manual testing, I discovered a publicly accessible directory listing at `
 
 **Screenshot 6: Publicly Accessible Directory**
 
-[Directory Listing](Screenshots/E-06-directory-listing.png)
+[Directory Listing](E-06-directory-listing.png)
 
 ### Step 3 – PDF Password Assessment
 
@@ -84,7 +84,7 @@ I performed password recovery analysis on the provided PDF test files to assess 
 
 **Screenshot 7: PDF Password Assessment**
 
-[PDF Password Testing](Screenshots/E-07-pdf-password.png)
+[PDF Password Testing](E-07-pdf-password.png)
 
 ---
 
@@ -98,7 +98,7 @@ The scan reported several alerts related to application security, configuration,
 
 **Screenshot 8: OWASP ZAP Alerts**
 
-[ZAP Scan Results](Screenshots/E-08-zap-alerts.png)
+[ZAP Scan Results](E-08-zap-alerts.png)
 
 ---
 
@@ -112,7 +112,7 @@ The file was publicly downloadable without authentication.
 
 **Screenshot 10: Publicly Exposed Database Backup**
 
-[Database Backup Evidence](Screenshots/E-10-database-backup.png)
+[Database Backup Evidence](E-10-database-backup.png)
 
 ### Step 2 – Database Backup Assessment
 
@@ -120,7 +120,7 @@ The backup contained database structures and staff and shareholder records. This
 
 **Screenshot 11: Database Backup Assessment**
 
-[Backup Assessment](Screenshots/E-11-backup-assessment.png)
+[Backup Assessment](E-11-backup-assessment.png)
 
 ---
 

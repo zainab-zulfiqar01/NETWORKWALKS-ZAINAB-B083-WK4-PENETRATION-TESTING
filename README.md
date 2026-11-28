@@ -165,8 +165,7 @@ The assessment highlighted the importance of protecting sensitive information, s
 ## Project Report
 
 The complete Week 4 report includes the testing methodology, identified findings, risk analysis, recommendations, and supporting evidence.
-View / Download Week 4 Report (PDF)
-[**Download Week 4 Report (PDF)**](Wk4.pdf)
+[Download Week 4 Report (PDF)](Wk4.pdf)
 
 ---
 

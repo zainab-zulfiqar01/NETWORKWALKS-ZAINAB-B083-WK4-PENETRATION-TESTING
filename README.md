@@ -30,7 +30,7 @@ The scan identified 11 open TCP ports, while most services returned tcpwrapped r
 
 **Screenshot 1: Nmap Port Scan Results**
 
-[Nmap Scan](E-01-nmap-scan.png)
+![Nmap Scan](E-01-nmap-scan.png)
 
 ### Step 2 – Subdomain Enumeration
 
@@ -38,7 +38,7 @@ I performed subdomain enumeration to identify publicly exposed subdomains associ
 
 **Screenshot 2: Subdomain Enumeration Results**
 
-[Subdomain Enumeration](E-02-subdomain-enumeration.png)
+![Subdomain Enumeration](E-02-subdomain-enumeration.png)
 
 ### Step 3 – HTTP Header Analysis
 
